@@ -3,11 +3,11 @@ const teams = [
     { name: "Civil Engineering (CE)", points: 0 },
     { name: "Mechanical Engineering (ME)", points: 0 },
     { name: "Electrical and Electronics Engineering (EEE)", points: 0 },
-    { name: "Electronics Engineering (EL)", points: 2 },
-    { name: "Automobile Engineering (AU)", points: 30 },
-    { name: "Computer Engineering (CO)", points: 50 },
+    { name: "Electronics Engineering (EL)", points: 0 },
+    { name: "Automobile Engineering (AU)", points: 0 },
+    { name: "Computer Engineering (CO)", points: 0 },
     { name: "Computer Science & Chemical Engineering", points: 0 },
-    { name: "Civil Planning & Electrical & Electric Vehicle Technology", points: 10 }
+    { name: "Civil Planning & Electrical & Electric Vehicle Technology", points: 0 }
 ];
 
 function displayTeams() {
