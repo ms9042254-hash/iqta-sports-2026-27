@@ -28,6 +28,7 @@ const sports = [
         icon: "🏸",
         status: "Published"
     },
+   
     {
         name: "Table Tennis",
         icon: "🏓",
@@ -116,7 +117,7 @@ const itemResults = [
         positions: []
     },
     {
-        sport: "Badminton",
+        sport: "Badminton(Boys)",
         status: "Published",
         positions: [
             {
@@ -126,6 +127,20 @@ const itemResults = [
             {
                 rank: "2nd",
                 department: "Computer Science & Chemical Engineering"
+            }
+        ]
+    },
+   {
+        sport: "Badminton(Girls)",
+        status: "Published",
+        positions: [
+            {
+                rank: "1st",
+                department: "Computer Engineering"
+            },
+            {
+                rank: "2nd",
+                department: "Civil Engineering"
             }
         ]
     },
