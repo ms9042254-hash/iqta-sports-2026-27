@@ -7,128 +7,231 @@
 
     <title>IQTA Students Union 2026-27 | Sports Meet</title>
 
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="IQTA Students Union 2026-27 college sports meet results and department leaderboard.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css?v=3">
 </head>
 
 <body>
 
     <!-- HEADER -->
-    <header>
-        <div class="logo">
-            IQTA
-            <span>Students Union 2026-27</span>
-        </div>
+    <header class="header">
+        <a href="#home" class="brand">
+            <div class="brand-logo">IQTA</div>
+            <div class="brand-text">
+                <strong>STUDENTS UNION</strong>
+                <span>2026 — 2027</span>
+            </div>
+        </a>
 
-        <nav>
+        <nav class="navbar">
             <a href="#home">Home</a>
-            <a href="#scores">Item Result</a>
+            <a href="#scores">Sports</a>
+            <a href="#results">Results</a>
             <a href="#teams">Point Table</a>
         </nav>
+
+        <a href="#teams" class="header-button">LEADERBOARD ↗</a>
     </header>
 
-    <!-- HERO -->
-    <section class="hero" id="home">
-        <h1>COLLEGE SPORTS MEET</h1>
-        <p>Every Match. Every Moment. Every Victory.</p>
-        <a href="#scores" class="btn">View Scores</a>
-    </section>
 
-    <!-- ITEM RESULT -->
-    <section class="container" id="scores">
+    <main>
 
-        <h2>ITEM RESULT</h2>
+        <!-- HERO -->
+        <section class="hero" id="home">
 
-        <div class="matches" id="matchList">
+            <div class="hero-content">
 
-            <div class="team">
-                <span class="rank">01</span>
-                <h3> Football</h3>
-                <p>🥇 1st Place: <span>Not Published</span></p>
-                    <p>🥈 2nd Place: <span>Not Published</span></p>
-                    <p>🥉 3rd Place: <span>Not Published</span></p>
+                <div class="eyebrow">
+                    <span class="live-dot"></span>
+                    IQTA STUDENTS UNION PRESENTS
+                </div>
+
+                <h1>
+                    COLLEGE<br>
+                    <span>SPORTS MEET</span>
+                </h1>
+
+                <p>
+                    Every Match. Every Moment. Every Victory.
+                    <br>
+                    Celebrating talent, teamwork and sportsmanship.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#scores" class="primary-button">EXPLORE SPORTS ↗</a>
+                    <a href="#teams" class="secondary-button">VIEW POINT TABLE</a>
+                </div>
+
+                <div class="hero-year">
+                    <span>SPORTS SEASON</span>
+                    <strong>2026 / 27</strong>
+                </div>
+
             </div>
 
-            <div class="team">
-                <span class="rank">02</span>
-                <h3> Cricket</h3>
-                <p>🥇 1st Place: <span>Not Published</span></p>
-                    <p>🥈 2nd Place: <span>Not Published</span></p>
-                    <p>🥉 3rd Place: <span>Not Published</span></p>
+            <div class="hero-decoration">
+                <div class="hero-circle circle-one"></div>
+                <div class="hero-circle circle-two"></div>
+                <div class="hero-watermark">IQTA</div>
             </div>
 
-            <div class="team">
-                <span class="rank">03</span>
-                <h3> Volleyball</h3>
-                <p>🥇 1st Place: <span>Not Published</span></p>
-                    <p>🥈 2nd Place: <span>Not Published</span></p>
-                    <p>🥉 3rd Place: <span>Not Published</span></p>
+        </section>
+
+
+        <!-- DASHBOARD OVERVIEW -->
+        <section class="overview container">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">SPORTS OVERVIEW</span>
+                    <h2>TOURNAMENT DASHBOARD</h2>
+                </div>
+                <span class="season-tag">2026–27 SEASON</span>
             </div>
 
-            <div class="team">
-                <span class="rank">04</span>
-                <h3> Badminton</h3>
-                <p>🥇 1st Place: <span>Electrical and Electronics Engineering</span></p>
-                    <p>🥈 2nd Place: <span>Computer Science & Chemical Engineering</span></p>
-                
+            <div class="overview-grid">
+
+                <div class="overview-card">
+                    <div class="overview-icon">🏆</div>
+                    <div>
+                        <span>SPORTS EVENTS</span>
+                        <h3 id="eventCount">08</h3>
+                    </div>
+                </div>
+
+                <div class="overview-card">
+                    <div class="overview-icon">🏫</div>
+                    <div>
+                        <span>PARTICIPATING DEPARTMENTS</span>
+                        <h3 id="departmentCount">08</h3>
+                    </div>
+                </div>
+
+                <div class="overview-card">
+                    <div class="overview-icon">📊</div>
+                    <div>
+                        <span>PUBLISHED RESULTS</span>
+                        <h3 id="publishedCount">01</h3>
+                    </div>
+                </div>
+
+                <div class="overview-card">
+                    <div class="overview-icon">⭐</div>
+                    <div>
+                        <span>TOP DEPARTMENT</span>
+                        <h3 class="top-department" id="topDepartment">CS & CHE</h3>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- SPORTS -->
+        <section class="container section" id="scores">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">COMPETITION CATEGORIES</span>
+                    <h2>SPORTS EVENTS</h2>
+                    <p>Explore all tournament categories.</p>
+                </div>
             </div>
 
-            <div class="team">
-                <span class="rank">05</span>
-                <h3> Table Tennis</h3>
-                <p>🥇 1st Place: <span>Not Published</span></p>
-                    <p>🥈 2nd Place: <span>Not Published</span></p>
-                    <p>🥉 3rd Place: <span>Not Published</span></p>
+            <div class="sports-grid" id="matchList"></div>
+
+        </section>
+
+
+        <!-- RESULTS -->
+        <section class="results-section" id="results">
+
+            <div class="container section">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">LATEST UPDATES</span>
+                        <h2>ITEM RESULTS</h2>
+                        <p>Official event results and position holders.</p>
+                    </div>
+
+                    <span class="result-indicator">
+                        <span class="live-dot"></span>
+                        RESULT UPDATES
+                    </span>
+                </div>
+
+                <div class="results-list" id="resultList"></div>
+
             </div>
 
-            <div class="team">
-                <span class="rank">06</span>
-                <h3> Athletics</h3>
-                <p>🥇 1st Place: <span>Not Published</span></p>
-                    <p>🥈 2nd Place: <span>Not Published</span></p>
-                    <p>🥉 3rd Place: <span>Not Published</span></p>
+        </section>
+
+
+        <!-- LEADERBOARD -->
+        <section class="container section" id="teams">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">DEPARTMENT CHAMPIONSHIP</span>
+                    <h2>OVERALL POINT TABLE</h2>
+                    <p>Department-wise tournament standings.</p>
+                </div>
+
+                <span class="season-tag">OFFICIAL STANDINGS</span>
             </div>
 
-            <div class="team">
-                <span class="rank">07</span>
-                <h3> Basketball</h3>
-                <p>🥇 1st Place: <span>Not Published</span></p>
-                    <p>🥈 2nd Place: <span>Not Published</span></p>
-                    <p>🥉 3rd Place: <span>Not Published</span></p>
+            <div class="leaderboard">
+
+                <div class="leaderboard-header">
+                    <span>RANK</span>
+                    <span>DEPARTMENT</span>
+                    <span>POINTS</span>
+                </div>
+
+                <div id="teamList"></div>
+
             </div>
 
-            <div class="team">
-                <span class="rank">08</span>
-                <h3> Ball Badminton</h3>
-                <p>🥇 1st Place: <span>Not Published</span></p>
-                    <p>🥈 2nd Place: <span>Not Published</span></p>
-                    <p>🥉 3rd Place: <span>Not Published</span></p>
-            </div>
+            <p class="table-note">
+                * Points are displayed according to the currently recorded results.
+            </p>
 
-        </div>
+        </section>
 
-    </section>
+    </main>
 
-    <!-- POINT TABLE -->
-    <section class="container" id="teams">
-
-        <h2>OVERALL POINT TABLE</h2>
-
-        <div class="teams" id="teamList">
-            <!-- JavaScript automatically loads and sorts teams -->
-        </div>
-
-    </section>
 
     <!-- FOOTER -->
     <footer>
-        <h3>IQTA STUDENTS UNION</h3>
-        <p>Official College Sports Score Updates</p>
-        <p>© 2026-27 IQTA Students Union. All Rights Reserved.</p>
+
+        <div class="footer-brand">IQTA</div>
+
+        <h3>STUDENTS UNION 2026–27</h3>
+
+        <p>
+            Every Match. Every Moment. Every Victory.
+        </p>
+
+        <div class="footer-line"></div>
+
+        <p class="copyright">
+            © 2026–27 IQTA Students Union. All Rights Reserved.
+        </p>
+
+        <p class="footer-credit">
+            Designed for SSM Polytechnic College Tirur
+        </p>
+
     </footer>
 
-    
-<script src="script.js?v=2"></script>
 
+    <script src="script.js?v=3"></script>
 
 </body>
 </html>
