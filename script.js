@@ -58,7 +58,7 @@ const teams = [
     {
         name: "Civil Engineering",
         code: "CS",
-        points: 12
+        points: 0
     },
     {
         name: "Mechanical Engineering",
@@ -83,12 +83,12 @@ const teams = [
     {
         name: "Computer Engineering",
         code: "CP",
-        points: 100
+        points: 0
     },
     {
         name: "Computer Science & Chemical Engineering",
         code: "CS & CH",
-        points: 25
+        points: 0
     },
     {
         name: "Civil Planning & Electrical & Electric Vehicle Technology",
