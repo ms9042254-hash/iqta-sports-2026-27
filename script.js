@@ -48,6 +48,11 @@ const sports = [
         name: "Ball Badminton",
         icon: "🥎",
         status: ""
+    },
+    {
+        name: "Ball Badminton",
+        icon: "🥎",
+        status: ""
     }
 ];
 
