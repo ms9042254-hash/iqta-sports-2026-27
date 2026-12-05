@@ -7,7 +7,7 @@ const teams = [
     { name: "Automobile Engineering (AU)", points: 0 },
     { name: "Computer Engineering (CO)", points: 50 },
     { name: "Computer Science & Chemical Engineering", points: 20 },
-    { name: "Civil Planning & Electrical & Electric Vehicle Technology", points: 0 }
+    { name: "Civil Planning & Electrical & Electric Vehicle Technology", points: 30 }
 ];
 
 function displayTeams() {
