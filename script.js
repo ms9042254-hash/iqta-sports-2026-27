@@ -3,7 +3,7 @@ const teams = [
     { name: "Civil Engineering (CE)", points: 0 },
     { name: "Mechanical Engineering (ME)", points: 0 },
     { name: "Electrical and Electronics Engineering (EEE)", points: 0 },
-    { name: "Electronics Engineering (EL)", points: 0 },
+    { name: "Electronics Engineering (EL)", points: 100 },
     { name: "Automobile Engineering (AU)", points: 60 },
     { name: "Computer Engineering (CO)", points: 50 },
     { name: "Computer Science & Chemical Engineering", points: 20 },
