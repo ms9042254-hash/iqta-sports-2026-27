@@ -4,7 +4,7 @@ const teams = [
     { name: "Mechanical Engineering (ME)", points: 0 },
     { name: "Electrical and Electronics Engineering (EEE)", points: 0 },
     { name: "Electronics Engineering (EL)", points: 2 },
-    { name: "Automobile Engineering (AU)", points: 0 },
+    { name: "Automobile Engineering (AU)", points: 30 },
     { name: "Computer Engineering (CO)", points: 50 },
     { name: "Computer Science & Chemical Engineering", points: 0 },
     { name: "Civil Planning & Electrical & Electric Vehicle Technology", points: 10 }
