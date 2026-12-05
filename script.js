@@ -63,7 +63,7 @@ const teams = [
     {
         name: "Civil Engineering",
         code: "CS",
-        points: 0
+        points: 89
     },
     {
         name: "Mechanical Engineering",
