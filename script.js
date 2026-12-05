@@ -68,7 +68,7 @@ const teams = [
     {
         name: "Mechanical Engineering",
         code: "MS",
-        points: 0
+        points: 98
     },
     {
         name: "Electrical and Electronics Engineering",
