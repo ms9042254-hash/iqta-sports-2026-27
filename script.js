@@ -11,43 +11,43 @@ const sports = [
     {
         name: "Football",
         icon: "⚽",
-        status: "Not Published"
+        status: ""
     },
     {
         name: "Cricket",
         icon: "🏏",
-        status: "Not Published"
+        status: ""
     },
     {
         name: "Volleyball",
         icon: "🏐",
-        status: "Not Published"
+        status: ""
     },
     {
         name: "Badminton",
         icon: "🏸",
-        status: "Published"
+        status: ""
     },
    
     {
         name: "Table Tennis",
         icon: "🏓",
-        status: "Not Published"
+        status: ""
     },
     {
         name: "Athletics",
         icon: "🏃",
-        status: "Not Published"
+        status: ""
     },
     {
         name: "Basketball",
         icon: "🏀",
-        status: "Not Published"
+        status: ""
     },
     {
         name: "Ball Badminton",
         icon: "🥎",
-        status: "Not Published"
+        status: ""
     }
 ];
 
