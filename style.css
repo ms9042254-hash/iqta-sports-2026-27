@@ -1,0 +1,466 @@
+
+/* =====================================
+   IQTA STUDENTS UNION 2026-27
+   PREMIUM SOLID GREEN & BLUE THEME
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+    --bg: #07111f;
+    --surface: #10251f;
+    --surface-light: #173b32;
+    --primary: #22c55e;
+    --secondary: #2563eb;
+    --white: #ffffff;
+    --muted: #a7b8b0;
+    --border: rgba(255,255,255,0.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--white);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* BACKGROUND EFFECT */
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 500px;
+    height: 500px;
+    background: rgba(34,197,94,0.08);
+    filter: blur(120px);
+    border-radius: 50%;
+    top: -150px;
+    right: -150px;
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* HEADER */
+
+header {
+    width: 100%;
+    min-height: 85px;
+    padding: 15px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #07111f;
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: var(--primary);
+}
+
+.logo span {
+    display: block;
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #cbd5e1;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+    position: relative;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 0;
+    height: 2px;
+    background: var(--primary);
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--primary);
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 570px;
+    padding: 100px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: #0b2030;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    border: 1px solid rgba(34,197,94,0.18);
+    border-radius: 50%;
+    box-shadow: 0 0 0 50px rgba(34,197,94,0.025),
+                0 0 0 100px rgba(37,99,235,0.025);
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 75px);
+    font-weight: 900;
+    letter-spacing: 3px;
+    line-height: 1.1;
+    color: var(--primary);
+    z-index: 1;
+    animation: fadeUp 1s ease;
+}
+
+.hero p {
+    color: #cbd5e1;
+    font-size: 17px;
+    margin: 22px 0 35px;
+    letter-spacing: 1px;
+    z-index: 1;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--primary);
+    color: #07111f;
+    text-decoration: none;
+    padding: 15px 35px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    transition: 0.3s;
+    z-index: 1;
+    box-shadow: none;
+}
+
+.btn:hover {
+    background: var(--secondary);
+    color: white;
+    transform: translateY(-5px);
+    box-shadow: none;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+    padding: 85px 0;
+}
+
+.container > h2 {
+    font-size: 29px;
+    font-weight: 900;
+    text-align: center;
+    margin-bottom: 45px;
+    letter-spacing: 1.5px;
+}
+
+.container > h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    margin: 15px auto 0;
+    border-radius: 5px;
+    background: var(--primary);
+}
+
+/* TEAM CARDS */
+
+.teams {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 22px;
+}
+
+.team {
+    background: #10251f;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 28px 18px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.35s ease;
+}
+
+.team::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: var(--secondary);
+    transform: scaleX(0);
+    transition: 0.35s;
+}
+
+.team:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+
+.team:hover::before {
+    transform: scaleX(1);
+}
+
+.team h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #e2e8f0;
+    min-height: 55px;
+}
+
+.team h2 {
+    font-size: 52px;
+    font-weight: 900;
+    color: var(--primary);
+    margin-top: 12px;
+    margin-bottom: 0;
+}
+
+.team p {
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 800;
+}
+
+/* RANK NUMBER */
+
+.rank {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #173b32;
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: 900;
+    margin-bottom: 18px;
+}
+
+/* LIVE MATCHES */
+
+.matches {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 25px;
+}
+
+.matches .team {
+    background: #102d42;
+}
+
+.matches .team p {
+    color: var(--primary);
+}
+
+/* RESULTS */
+
+#resultList {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+
+.result {
+    background: var(--surface);
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    color: #cbd5e1;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.result:hover {
+    border-color: var(--primary);
+    transform: translateY(-4px);
+}
+
+.result h3 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #050e18;
+    border-top: 1px solid var(--border);
+    padding: 45px 20px;
+    text-align: center;
+}
+
+footer h3 {
+    color: var(--primary);
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 6px;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* TABLET */
+
+@media(max-width: 1000px) {
+
+    .teams {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    header {
+        padding: 15px 4%;
+    }
+
+    nav {
+        gap: 18px;
+    }
+}
+
+/* MOBILE */
+
+@media(max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px 10px;
+    }
+
+    .logo {
+        font-size: 26px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 70px 15px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .container {
+        width: 92%;
+        padding: 55px 0;
+    }
+
+    .container > h2 {
+        font-size: 23px;
+    }
+
+    .teams {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .matches,
+    #resultList {
+        grid-template-columns: 1fr;
+    }
+
+    .team {
+        padding: 25px 15px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media(max-width: 400px) {
+
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 10px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}

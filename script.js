@@ -1,0 +1,42 @@
+
+const teams = [
+    { name: "Civil Engineering (CE)", points: 0 },
+    { name: "Mechanical Engineering (ME)", points: 0 },
+    { name: "Electrical and Electronics Engineering (EEE)", points: 0 },
+    { name: "Electronics Engineering (EL)", points: 0 },
+    { name: "Automobile Engineering (AU)", points: 0 },
+    { name: "Computer Engineering (CO)", points: 0 },
+    { name: "Computer Science & Chemical Engineering", points: 0 },
+    { name: "Civil Planning & Electrical & Electric Vehicle Technology", points: 0 }
+];
+
+function displayTeams() {
+
+    const teamList = document.getElementById("teamList");
+
+    const sortedTeams = [...teams].sort(
+        (a, b) => b.points - a.points
+    );
+
+    teamList.innerHTML = "";
+
+    sortedTeams.forEach((team, index) => {
+
+        teamList.innerHTML += `
+            <div class="team">
+                <span class="rank">
+                    ${String(index + 1).padStart(2, "0")}
+                </span>
+
+                <h3>${team.name}</h3>
+
+                <h2>${team.points}</h2>
+
+                <p>POINTS</p>
+            </div>
+        `;
+
+    });
+}
+
+displayTeams();
