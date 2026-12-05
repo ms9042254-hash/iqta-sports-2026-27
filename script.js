@@ -146,8 +146,17 @@ const itemResults = [
     },
     {
         sport: "Table Tennis",
-        status: "Not Published",
-        positions: []
+        status: "Published",
+        positions: [
+            {
+                rank: "1st",
+                department: "Mechanical Engineering"
+            },
+            {
+                rank: "2nd",
+                department: "ElectronicsEngineering"
+            }
+        ]
     },
     {
         sport: "Athletics",
