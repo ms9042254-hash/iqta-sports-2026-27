@@ -30,11 +30,11 @@ const sports = [
 /* DEPARTMENT DATA */
 
 const teams = [
-    { name: "Civil Engineering", code: "CS", points: 89 },
-    { name: "Mechanical Engineering", code: "MS", points: 98 },
+    { name: "Civil Engineering", code: "CS", points: 0 },
+    { name: "Mechanical Engineering", code: "MS", points: 0 },
     { name: "Electrical and Electronics Engineering", code: "EEE", points: 0 },
     { name: "Electronics Engineering", code: "EL", points: 0 },
-    { name: "Automobile Engineering", code: "AS", points: 90 },
+    { name: "Automobile Engineering", code: "AS", points: 0 },
     { name: "Computer Engineering", code: "CP", points: 0 },
     { name: "Computer Science & Chemical Engineering", code: "CS & CH", points: 0 },
     { name: "Civil Planning & Electrical & Electric Vehicle Technology", code: "CVP & EV", points: 0 }
@@ -44,36 +44,258 @@ const teams = [
 /* ITEM RESULTS */
 
 const itemResults = [
-    { sport: "Football", status: "Not Published", positions: [] },
-    { sport: "Cricket", status: "Not Published", positions: [] },
-    { sport: "Volleyball", status: "Not Published", positions: [] },
     {
-        sport: "Badminton(Boys)",
-        status: "Published",
+        sport: "100m Race(Men)",
+        status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
             { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
     {
-        sport: "Badminton(Girls)",
-        status: "Published",
+        sport: "100m Race(Women)",
+        status: "Not Published",
         positions: [
-            { rank: "1st", department: "Computer Engineering" },
-            { rank: "2nd", department: "Civil Engineering" }
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
     {
-        sport: "Table Tennis",
-        status: "Published",
+        sport: "200m Race(Men)",
+        status: "Not Published",
         positions: [
-            { rank: "1st", department: "Mechanical Engineering" },
-            { rank: "2nd", department: "ElectronicsEngineering" }
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
-    { sport: "Athletics", status: "Not Published", positions: [] },
-    { sport: "Basketball", status: "Not Published", positions: [] },
-    { sport: "Ball Badminton", status: "Not Published", positions: [] }
+    {
+        sport: "200m Race(Women)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
+    {
+        sport: "400m Race(Men)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
+    {
+        sport: "400m Race(Women)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
+    {
+        sport: "800m Race(Men)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
+    {
+        sport: "800m Race(Women)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
+    {
+        sport: "1500m Race(Men)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
+    {
+        sport: "1500m Race(Women)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
+    {
+        sport: "5000m Race(Men)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
+    {
+        sport: "10,000m Race(Men)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
+    {
+        sport: "4*100m Relay(Men)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
+    {
+        sport: "4*100m Relay(Women)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
+    {
+        sport: "4*400m Relay(Men)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
+    {
+        sport: "4*400m Relay(Women)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
+    {
+        sport: "Shot Put(Men)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
+    {
+        sport: "Shot Put(Women)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
+    {
+        sport: "Discus Throw(Men)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
+    {
+        sport: "Discus Throw(Women)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
+    {
+        sport: "Javelin Throw(Men)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
+    {
+        sport: "Javelin Throw(Women)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
+    {
+        sport: "Hammer Throw(Men)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
+    {
+        sport: "Long Jump(Men)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
+    {
+        sport: "Long Jump(Women)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
+    {
+        sport: "High Jump(Men)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
+    {
+        sport: "High Jump(Women)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
+    {
+        sport: "Triple Jump(Men)",
+        status: "Not Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "3rd", department: "Computer Science & Chemical Engineering" }
+        ]
+    },
 ];
 
 
