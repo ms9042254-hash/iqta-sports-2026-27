@@ -8,17 +8,22 @@
 /* SPORTS DATA */
 
 const sports = [
-    { name: "Track", icon: "100m Race", status: "" },
-    { name: "Cricket", icon: "🏏", status: "" },
-    { name: "Volleyball", icon: "🏐", status: "" },
-    { name: "Badminton", icon: "🏸", status: "" },
-    { name: "Table Tennis", icon: "🏓", status: "" },
-    { name: "Athletics", icon: "🏃", status: "" },
-    { name: "Basketball", icon: "🏀", status: "" },
-    { name: "Ball Badminton", icon: "🥎", status: "" },
-    { name: "Basketball", icon: "🏀", status: "" },
-    { name: "Ball Badminton", icon: "🥎", status: "" },
-    { name: "Ball Badminton", icon: "🥎", status: "" }
+    { name: "100m Race", icon: "🏅", status: "Men & Women" },
+    { name: "200m Race", icon: "🏅", status: "Men & Women" },
+    { name: "400m Race", icon: "🏅", status: "Men & Women" },
+    { name: "800m Race", icon: "🏅", status: "Men & Women" },
+    { name: "1500m Race", icon: "🏅", status: "Men & Women" },
+    { name: "5000m Race", icon: "🏅", status: "Men" },
+    { name: "10,000m Race", icon: "🏅", status: "Men" },
+    { name: "4*100m Relay", icon: "🏅", status: "Men & Women" },
+    { name: "4*400m Relay", icon: "🏅", status: "Men & Women" },
+    { name: "Shot Put", icon: "🏅", status: "Men & Women" },
+    { name: "Discus Throw", icon: "🏅", status: "Men & Women" },
+    { name: "Javelin Throw", icon: "🏅", status: "Men & Women" },
+    { name: "Hammer Throw", icon: "🏅", status: "Men" },
+    { name: "Long Jump", icon: "🏅", status: "Men & Women" },
+    { name: "High Jump", icon: "🏅", status: "Men & Women" },
+    { name: "Triple Jump", icon: "🏅", status: "Men" }
 ];
 
 
