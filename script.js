@@ -1,13 +1,11 @@
 
 /* ==========================================
    IQTA STUDENTS UNION 2026-27
-   PREMIUM PROFESSIONAL SPORTS DASHBOARD
+   SPORTS DASHBOARD
 ========================================== */
 
 
-/* ==========================================
-   1. SPORTS DATA
-========================================== */
+/* SPORTS DATA */
 
 const sports = [
     { name: "100m Race", icon: "🏅", status: "" },
@@ -34,9 +32,7 @@ const sports = [
 ];
 
 
-/* ==========================================
-   2. DEPARTMENT DATA
-========================================== */
+/* DEPARTMENT DATA */
 
 const teams = [
     { name: "Civil Engineering", code: "CS", points: 0 },
@@ -50,13 +46,11 @@ const teams = [
 ];
 
 
-/* ==========================================
-   3. ITEM RESULTS
-========================================== */
+/* ITEM RESULTS */
 
 const itemResults = [
-    {
-        sport: "Badminton (Boys)",
+     {
+        sport: "Badminton(Boys)",
         status: "Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
@@ -64,8 +58,8 @@ const itemResults = [
             { rank: "3rd", department: "Muhammed Sinan" }
         ]
     },
-    {
-        sport: "Badminton (Boys)",
+     {
+        sport: "Badminton(Boys)",
         status: "Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
@@ -73,8 +67,8 @@ const itemResults = [
             { rank: "3rd", department: "Muhammed Sinan" }
         ]
     },
-    {
-        sport: "Badminton (Boys)",
+     {
+        sport: "Badminton(Boys)",
         status: "Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
@@ -82,8 +76,8 @@ const itemResults = [
             { rank: "3rd", department: "Muhammed Sinan" }
         ]
     },
-    {
-        sport: "Badminton (Boys)",
+     {
+        sport: "Badminton(Boys)",
         status: "Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
@@ -91,8 +85,8 @@ const itemResults = [
             { rank: "3rd", department: "Muhammed Sinan" }
         ]
     },
-    {
-        sport: "Badminton (Boys)",
+   {
+        sport: "Badminton(Boys)",
         status: "Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
@@ -100,8 +94,8 @@ const itemResults = [
             { rank: "3rd", department: "Muhammed Sinan" }
         ]
     },
-    {
-        sport: "Badminton (Boys)",
+     {
+        sport: "Badminton(Boys)",
         status: "Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
@@ -109,8 +103,8 @@ const itemResults = [
             { rank: "3rd", department: "Muhammed Sinan" }
         ]
     },
-    {
-        sport: "Badminton (Boys)",
+     {
+        sport: "Badminton(Boys)",
         status: "Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
@@ -118,8 +112,8 @@ const itemResults = [
             { rank: "3rd", department: "Muhammed Sinan" }
         ]
     },
-    {
-        sport: "Badminton (Boys)",
+   {
+        sport: "Badminton(Boys)",
         status: "Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
@@ -127,8 +121,8 @@ const itemResults = [
             { rank: "3rd", department: "Muhammed Sinan" }
         ]
     },
-    {
-        sport: "Badminton (Boys)",
+     {
+        sport: "Badminton(Boys)",
         status: "Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
@@ -136,8 +130,8 @@ const itemResults = [
             { rank: "3rd", department: "Muhammed Sinan" }
         ]
     },
-    {
-        sport: "Badminton (Boys)",
+     {
+        sport: "Badminton(Boys)",
         status: "Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
@@ -145,8 +139,8 @@ const itemResults = [
             { rank: "3rd", department: "Muhammed Sinan" }
         ]
     },
-    {
-        sport: "Badminton (Boys)",
+     {
+        sport: "Badminton(Boys)",
         status: "Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
@@ -154,131 +148,85 @@ const itemResults = [
             { rank: "3rd", department: "Muhammed Sinan" }
         ]
     },
-    {
-        sport: "Badminton (Boys)",
+     {
+        sport: "Badminton(Boys)",
         status: "Not Published",
-        positions: []
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
+            { rank: "3rd", department: "Muhammed Sinan" }
+        ]
     }
 ];
 
 
-/* ==========================================
-   4. DISPLAY SPORTS
-========================================== */
+/* DISPLAY SPORTS */
 
 function displaySports() {
-
     const matchList = document.getElementById("matchList");
-
     if (!matchList) return;
 
     matchList.innerHTML = sports.map((sport, index) => {
-
         const published = sport.status === "Published";
 
         return `
             <article class="sport-card">
-
                 <span class="sport-number">
                     EVENT ${String(index + 1).padStart(2, "0")}
                 </span>
-
-                <div class="sport-icon">
-                    ${sport.icon}
-                </div>
-
+                <div class="sport-icon">${sport.icon}</div>
                 <h3>${sport.name}</h3>
-
                 <div class="sport-status">
-                    <span class="status-dot ${published ? "active" : ""}"></span>
-                    ${sport.status || "Competition Event"}
+                    <span class="status-dot"
+                        style="${published ? 'background:#b7ff35' : ''}">
+                    </span>
+                    ${sport.status}
                 </div>
-
             </article>
         `;
-
     }).join("");
-
 }
 
 
-/* ==========================================
-   5. DISPLAY ITEM RESULTS
-========================================== */
+/* DISPLAY RESULTS */
 
 function displayResults() {
-
     const resultList = document.getElementById("resultList");
-
     if (!resultList) return;
 
-    if (itemResults.length === 0) {
-
-        resultList.innerHTML = `
-            <div class="result-card">
-                <h3>Results Coming Soon</h3>
-                <p>Official event results will be published here.</p>
-            </div>
-        `;
-
-        return;
-    }
-
     resultList.innerHTML = itemResults.map(result => {
-
         const published = result.status === "Published";
 
         const positionsHTML = published
             ? result.positions.map(position => `
                 <div class="result-position">
-
-                    <div class="position-number">
-                        ${position.rank}
-                    </div>
-
-                    <div class="position-text">
-                        ${position.department}
-                    </div>
-
+                    <div class="position-number">${position.rank}</div>
+                    <div class="position-text">${position.department}</div>
                 </div>
             `).join("")
-            : `
-                <p class="not-published">
-                    Official result has not been published yet.
-                </p>
-            `;
+            : `<p class="not-published">
+                Official result has not been published yet.
+               </p>`;
 
         return `
             <article class="result-card">
-
                 <div class="result-top">
-
                     <h3>${result.sport}</h3>
-
-                    <span class="result-status ${published ? "published" : ""}">
+                    <span class="result-status ${published ? 'published' : ''}">
                         ${result.status.toUpperCase()}
                     </span>
-
                 </div>
-
                 ${positionsHTML}
-
             </article>
         `;
-
     }).join("");
-
 }
 
 
-/* ==========================================
-   6. DISPLAY DEPARTMENT LEADERBOARD
-========================================== */
+/* DISPLAY DEPARTMENT LEADERBOARD */
 
 function displayTeams() {
-
     const teamList = document.getElementById("teamList");
-
     if (!teamList) return;
 
     const sortedTeams = [...teams].sort(
@@ -287,47 +235,30 @@ function displayTeams() {
     );
 
     teamList.innerHTML = sortedTeams.map((team, index) => {
-
         const rank = index + 1;
 
         return `
-            <div class="leaderboard-row ${rank === 1 && team.points > 0 ? "first-place" : ""}">
-
+            <div class="leaderboard-row ${rank === 1 && team.points > 0 ? 'first-place' : ''}">
                 <div class="leaderboard-rank">
                     ${String(rank).padStart(2, "0")}
                 </div>
-
-                <div class="department-info">
-
-                    <div class="department-name">
-                        ${team.name}
-                    </div>
-
-                    <div class="department-code">
-                        ${team.code}
-                    </div>
-
+                <div>
+                    <div class="department-name">${team.name}</div>
+                    <div class="department-code">${team.code}</div>
                 </div>
-
                 <div class="points">
                     ${team.points}
                     <small>POINTS</small>
                 </div>
-
             </div>
         `;
-
     }).join("");
-
 }
 
 
-/* ==========================================
-   7. UPDATE DASHBOARD STATISTICS
-========================================== */
+/* UPDATE DASHBOARD STATISTICS */
 
 function updateOverview() {
-
     const publishedResults = itemResults.filter(
         result => result.status === "Published"
     ).length;
@@ -341,50 +272,39 @@ function updateOverview() {
     const publishedCount = document.getElementById("publishedCount");
     const topDepartment = document.getElementById("topDepartment");
 
-    if (eventCount) {
+    if (eventCount)
         eventCount.textContent = String(sports.length).padStart(2, "0");
-    }
 
-    if (departmentCount) {
+    if (departmentCount)
         departmentCount.textContent = String(teams.length).padStart(2, "0");
-    }
 
-    if (publishedCount) {
+    if (publishedCount)
         publishedCount.textContent = String(publishedResults).padStart(2, "0");
-    }
 
-    if (topDepartment) {
-        topDepartment.textContent =
-            sortedTeams.length && sortedTeams[0].points > 0
-                ? sortedTeams[0].code
-                : "TBD";
-    }
-
+    if (topDepartment)
+        topDepartment.textContent = sortedTeams[0].points > 0
+            ? sortedTeams[0].code
+            : "TBD";
 }
 
 
-/* ==========================================
-   8. INITIALIZE WEBSITE
-========================================== */
+/* INITIALIZE WEBSITE */
 
 function initializeWebsite() {
-
     displaySports();
-
     displayResults();
-
     displayTeams();
-
     updateOverview();
-
 }
 
 
-/* ==========================================
-   9. RUN WEBSITE
-========================================== */
+/* RUN */
 
-document.addEventListener(
-    "DOMContentLoaded",
-    initializeWebsite
-);
+document.addEventListener("DOMContentLoaded", initializeWebsite);
+
+
+/* AUTOMATIC PAGE UPDATE - EVERY 60 SECONDS */
+
+setInterval(() => {
+    window.location.reload();
+}, 60000);
