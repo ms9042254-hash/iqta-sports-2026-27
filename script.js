@@ -8,12 +8,14 @@
 /* SPORTS DATA */
 
 const sports = [
-    { name: "Football", icon: "⚽", status: "" },
+    { name: "Track", icon: "100m Race", status: "" },
     { name: "Cricket", icon: "🏏", status: "" },
     { name: "Volleyball", icon: "🏐", status: "" },
     { name: "Badminton", icon: "🏸", status: "" },
     { name: "Table Tennis", icon: "🏓", status: "" },
     { name: "Athletics", icon: "🏃", status: "" },
+    { name: "Basketball", icon: "🏀", status: "" },
+    { name: "Ball Badminton", icon: "🥎", status: "" },
     { name: "Basketball", icon: "🏀", status: "" },
     { name: "Ball Badminton", icon: "🥎", status: "" },
     { name: "Ball Badminton", icon: "🥎", status: "" }
