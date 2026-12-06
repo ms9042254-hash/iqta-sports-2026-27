@@ -57,7 +57,7 @@ const itemResults = [
     { sport: "Volleyball", status: "Not Published", positions: [] },
     {
         sport: "Badminton(Boys)",
-        status: "Published",
+        status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
             { rank: "2nd", department: "Computer Science & Chemical Engineering" }
