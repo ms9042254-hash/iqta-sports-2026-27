@@ -8,38 +8,26 @@
 /* SPORTS DATA */
 
 const sports = [
-    { name: "100m Race", icon: "🏅", status: "" },
-    { name: "100m Race", icon: "🏅", status: "" },
-    { name: "100m Race", icon: "🏅", status: "" },
-    { name: "100m Race", icon: "🏅", status: "" },
-    { name: "100m Race", icon: "🏅", status: "" },
-    { name: "100m Race", icon: "🏅", status: "" },
-    { name: "100m Race", icon: "🏅", status: "" },
-    { name: "100m Race", icon: "🏅", status: "" },
-    { name: "100m Race", icon: "🏅", status: "" },
-    { name: "100m Race", icon: "🏅", status: "" },
-    { name: "100m Race", icon: "🏅", status: "" },
-    { name: "100m Race", icon: "🏅", status: "" },
-    { name: "100m Race", icon: "🏅", status: "" },
-    { name: "100m Race", icon: "🏅", status: "" },
-    { name: "100m Race", icon: "🏅", status: "" },
-    { name: "100m Race", icon: "🏅", status: "" },
-    { name: "100m Race", icon: "🏅", status: "" },
-    { name: "100m Race", icon: "🏅", status: "" },
-    { name: "100m Race", icon: "🏅", status: "" },
-    { name: "100m Race", icon: "🏅", status: "" },
-    { name: "100m Race", icon: "🏅", status: "" }
+    { name: "Football", icon: "⚽", status: "" },
+    { name: "Cricket", icon: "🏏", status: "" },
+    { name: "Volleyball", icon: "🏐", status: "" },
+    { name: "Badminton", icon: "🏸", status: "" },
+    { name: "Table Tennis", icon: "🏓", status: "" },
+    { name: "Athletics", icon: "🏃", status: "" },
+    { name: "Basketball", icon: "🏀", status: "" },
+    { name: "Ball Badminton", icon: "🥎", status: "" },
+    { name: "Ball Badminton", icon: "🥎", status: "" }
 ];
 
 
 /* DEPARTMENT DATA */
 
 const teams = [
-    { name: "Civil Engineering", code: "CS", points: 0 },
-    { name: "Mechanical Engineering", code: "MS", points: 0 },
+    { name: "Civil Engineering", code: "CS", points: 89 },
+    { name: "Mechanical Engineering", code: "MS", points: 98 },
     { name: "Electrical and Electronics Engineering", code: "EEE", points: 0 },
-    { name: "Electronics Engineering", code: "EL", points: 10 },
-    { name: "Automobile Engineering", code: "AS", points: 20 },
+    { name: "Electronics Engineering", code: "EL", points: 0 },
+    { name: "Automobile Engineering", code: "AS", points: 90 },
     { name: "Computer Engineering", code: "CP", points: 0 },
     { name: "Computer Science & Chemical Engineering", code: "CS & CH", points: 0 },
     { name: "Civil Planning & Electrical & Electric Vehicle Technology", code: "CVP & EV", points: 0 }
@@ -49,114 +37,36 @@ const teams = [
 /* ITEM RESULTS */
 
 const itemResults = [
-     {
+    { sport: "Football", status: "Not Published", positions: [] },
+    { sport: "Cricket", status: "Not Published", positions: [] },
+    { sport: "Volleyball", status: "Not Published", positions: [] },
+    {
         sport: "Badminton(Boys)",
         status: "Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
-            { rank: "3rd", department: "Muhammed Sinan" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
         ]
     },
-     {
-        sport: "Badminton(Boys)",
+    {
+        sport: "Badminton(Girls)",
         status: "Published",
         positions: [
-            { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
-            { rank: "3rd", department: "Muhammed Sinan" }
+            { rank: "1st", department: "Computer Engineering" },
+            { rank: "2nd", department: "Civil Engineering" }
         ]
     },
-     {
-        sport: "Badminton(Boys)",
+    {
+        sport: "Table Tennis",
         status: "Published",
         positions: [
-            { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
-            { rank: "3rd", department: "Muhammed Sinan" }
+            { rank: "1st", department: "Mechanical Engineering" },
+            { rank: "2nd", department: "ElectronicsEngineering" }
         ]
     },
-     {
-        sport: "Badminton(Boys)",
-        status: "Published",
-        positions: [
-            { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
-            { rank: "3rd", department: "Muhammed Sinan" }
-        ]
-    },
-   {
-        sport: "Badminton(Boys)",
-        status: "Published",
-        positions: [
-            { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
-            { rank: "3rd", department: "Muhammed Sinan" }
-        ]
-    },
-     {
-        sport: "Badminton(Boys)",
-        status: "Published",
-        positions: [
-            { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
-            { rank: "3rd", department: "Muhammed Sinan" }
-        ]
-    },
-     {
-        sport: "Badminton(Boys)",
-        status: "Published",
-        positions: [
-            { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
-            { rank: "3rd", department: "Muhammed Sinan" }
-        ]
-    },
-   {
-        sport: "Badminton(Boys)",
-        status: "Published",
-        positions: [
-            { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
-            { rank: "3rd", department: "Muhammed Sinan" }
-        ]
-    },
-     {
-        sport: "Badminton(Boys)",
-        status: "Published",
-        positions: [
-            { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
-            { rank: "3rd", department: "Muhammed Sinan" }
-        ]
-    },
-     {
-        sport: "Badminton(Boys)",
-        status: "Published",
-        positions: [
-            { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
-            { rank: "3rd", department: "Muhammed Sinan" }
-        ]
-    },
-     {
-        sport: "Badminton(Boys)",
-        status: "Published",
-        positions: [
-            { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
-            { rank: "3rd", department: "Muhammed Sinan" }
-        ]
-    },
-     {
-        sport: "Badminton(Boys)",
-        status: "Not Published",
-        positions: [
-            { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
-            { rank: "3rd", department: "Muhammed Sinan" }
-        ]
-    }
+    { sport: "Athletics", status: "Not Published", positions: [] },
+    { sport: "Basketball", status: "Not Published", positions: [] },
+    { sport: "Ball Badminton", status: "Not Published", positions: [] }
 ];
 
 
