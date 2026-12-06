@@ -28,7 +28,7 @@ const teams = [
     { name: "Electrical and Electronics Engineering", code: "EEE", points: 78 },
     { name: "Electronics Engineering", code: "EL", points: 100 },
     { name: "Automobile Engineering", code: "AS", points: 90 },
-    { name: "Computer Engineering", code: "CP", points: 0 },
+    { name: "Computer Engineering", code: "CP", points: 200 },
     { name: "Computer Science & Chemical Engineering", code: "CS & CH", points: 0 },
     { name: "Civil Planning & Electrical & Electric Vehicle Technology", code: "CVP & EV", points: 0 }
 ];
