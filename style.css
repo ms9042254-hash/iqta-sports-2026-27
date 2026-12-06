@@ -1,197 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-/* ==========================================
-   ATHLETICS EVENTS
-   IQTA STUDENTS UNION 2026-27
-   DARK NAVY + NEON GREEN
-========================================== */
+    <title>ANNUAL ATHLETIC MEET | IQTA Students Union 2026-27</title>
 
-.athletics-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px;
-}
+    <meta name="description" content="IQTA Students Union 2026-27 college sports meet results and department leaderboard.">
 
-.athletics-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 26px;
-    position: relative;
-    overflow: hidden;
-    transition: 0.25s;
-}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-.athletics-card:hover {
-    transform: translateY(-5px);
-    border-color: var(--green);
-    background: var(--surface-2);
-}
+    <link rel="stylesheet" href="style.css?v=4">
+</head>
 
-/* CATEGORY HEADER */
+<body>
 
-.athletics-card-header {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    padding-bottom: 20px;
-    margin-bottom: 22px;
-    border-bottom: 1px solid var(--border);
-}
+    <!-- HEADER -->
+    <header class="header">
 
-.athletics-icon {
-    width: 48px;
-    height: 48px;
-    display: grid;
-    place-items: center;
-    background: #1c2b3c;
-    border: 1px solid var(--border);
-    border-radius: 9px;
-    font-size: 24px;
-    flex-shrink: 0;
-}
+        <a href="#home" class="brand">
 
-.athletics-card-header h3 {
-    color: var(--green);
-    font-size: 17px;
-    font-weight: 900;
-    letter-spacing: 0.5px;
-}
+            <img
+                src="iqta-logo.png"
+                alt="IQTA Students Union Logo"
+                class="brand-image"
+            >
 
-.athletics-card-header p {
-    color: var(--muted);
-    font-size: 10px;
-    margin-top: 3px;
-}
+            <div class="brand-text">
+                <strong>IQTA Students Union</strong>
+                <span>2026 — 2027</span>
+            </div>
 
-/* TRACK AND FIELD GROUPS */
+        </a>
 
-.athletics-event-group {
-    margin-bottom: 25px;
-}
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#scores">Sports</a>
+            <a href="#results">Results</a>
+            <a href="#teams">Point Table</a>
+        </nav>
 
-.athletics-event-group:last-child {
-    margin-bottom: 0;
-}
+        <a href="#teams" class="header-button">
+            POINT TABLE ↗
+        </a>
 
-.athletics-event-group h4 {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    color: var(--green);
-    font-size: 11px;
-    font-weight: 900;
-    letter-spacing: 1.5px;
-    margin-bottom: 12px;
-}
+    </header>
 
-.athletics-event-group h4 span {
-    color: var(--green);
-    background: rgba(183,255,53,0.10);
-    border: 1px solid rgba(183,255,53,0.15);
-    border-radius: 4px;
-    padding: 4px 9px;
-    font-size: 9px;
-}
 
-/* EVENT LIST */
+    <main>
 
-.athletics-event-group ol {
-    padding-left: 25px;
-    margin: 0;
-}
+        <!-- HERO -->
+        <section class="hero" id="home">
 
-.athletics-event-group li {
-    color: #dce4ef;
-    font-size: 12px;
-    font-weight: 600;
-    padding: 9px 7px;
-    border-bottom: 1px solid var(--border);
-    transition: 0.2s;
-}
+            <div class="hero-content">
 
-.athletics-event-group li:last-child {
-    border-bottom: none;
-}
+                <div class="eyebrow">
+                    <span class="live-dot"></span>
+                    IQTA STUDENTS UNION PRESENTS
+                </div>
 
-.athletics-event-group li::marker {
-    color: var(--green);
-    font-weight: 900;
-}
+                <h1>
+                    COLLEGE<br>
+                    <span>ANNUAL ATHLETIC MEET</span>
+                </h1>
 
-.athletics-event-group li:hover {
-    color: var(--green);
-    padding-left: 12px;
-}
+                <p>
+                    64th Annual Athletic Meet 
+                    <br>
+                    Seethi Sahib Memorial Polytechnic College, Tirur
+                </p>
 
-/* ATHLETICS SECTION HEADING */
+                <div class="hero-buttons">
+                    <a href="#scores" class="primary-button">
+                        EXPLORE SPORTS ↗
+                    </a>
 
-#athletics .section-heading {
-    margin-bottom: 30px;
-}
+                    <a href="#teams" class="secondary-button">
+                        VIEW POINT TABLE
+                    </a>
+                </div>
 
-#athletics .season-tag {
-    color: var(--green);
-    border-color: rgba(183,255,53,0.2);
-}
+                <div class="hero-year">
+                    <span>SPORTS SEASON</span>
+                    <strong>2026 / 27</strong>
+                </div>
 
-/* TABLET */
+            </div>
 
-@media (max-width: 900px) {
+            <div class="hero-decoration">
+                <div class="hero-circle circle-one"></div>
+                <div class="hero-circle circle-two"></div>
+                <div class="hero-watermark">IQTA</div>
+            </div>
 
-    .athletics-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 15px;
-    }
+        </section>
 
-    .athletics-card {
-        padding: 20px;
-    }
 
-}
+        <!-- DASHBOARD OVERVIEW -->
+        <section class="overview container">
 
-/* MOBILE */
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">SPORTS OVERVIEW</span>
+                    <h2>TOURNAMENT DASHBOARD</h2>
+                </div>
 
-@media (max-width: 650px) {
+                <span class="season-tag">2026–27 SEASON</span>
+            </div>
 
-    .athletics-grid {
-        grid-template-columns: 1fr;
-        gap: 15px;
-    }
+            <div class="overview-grid">
 
-    .athletics-card {
-        padding: 19px;
-    }
+                <div class="overview-card">
+                    <div class="overview-icon">🏆</div>
+                    <div>
+                        <span>SPORTS EVENTS</span>
+                        <h3 id="eventCount">08</h3>
+                    </div>
+                </div>
 
-    .athletics-card-header h3 {
-        font-size: 16px;
-    }
+                <div class="overview-card">
+                    <div class="overview-icon">🏫</div>
+                    <div>
+                        <span>PARTICIPATING TEAMS</span>
+                        <h3 id="departmentCount">08</h3>
+                    </div>
+                </div>
 
-    .athletics-event-group li {
-        font-size: 12px;
-    }
+                <div class="overview-card">
+                    <div class="overview-icon">📊</div>
+                    <div>
+                        <span>PUBLISHED RESULTS</span>
+                        <h3 id="publishedCount">01</h3>
+                    </div>
+                </div>
 
-    #athletics .section-heading {
-        align-items: flex-start;
-    }
+                <div class="overview-card">
+                    <div class="overview-icon">⭐</div>
+                    <div>
+                        <span>TOP DEPARTMENT</span>
+                        <h3 class="top-department" id="topDepartment">CS & CHE</h3>
+                    </div>
+                </div>
 
-}
+            </div>
+        </section>
 
-/* SMALL MOBILE */
 
-@media (max-width: 380px) {
+        <!-- SPORTS -->
+        <section class="container section" id="scores">
 
-    .athletics-card {
-        padding: 15px;
-    }
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">COMPETITION CATEGORIES</span>
+                    <h2>SPORTS EVENTS</h2>
+                    <p>Explore all tournament categories.</p>
+                </div>
+            </div>
 
-    .athletics-icon {
-        width: 42px;
-        height: 42px;
-        font-size: 21px;
-    }
+            <div class="sports-grid" id="matchList"></div>
 
-    .athletics-event-group li {
-        font-size: 11px;
-    }
+        </section>
 
-}
+
+        <!-- RESULTS -->
+        <section class="results-section" id="results">
+
+            <div class="container section">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">LATEST UPDATES</span>
+                        <h2>ITEM RESULTS</h2>
+                        <p>Official event results and position holders.</p>
+                    </div>
+
+                    <span class="result-indicator">
+                        <span class="live-dot"></span>
+                        RESULT UPDATES
+                    </span>
+                </div>
+
+                <div class="results-list" id="resultList"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LEADERBOARD -->
+        <section class="container section" id="teams">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">DEPARTMENT CHAMPIONSHIP</span>
+                    <h2>OVERALL POINT TABLE</h2>
+                    <p>Department-wise tournament standings.</p>
+                </div>
+
+                <span class="season-tag">OFFICIAL STANDINGS</span>
+            </div>
+
+            <div class="leaderboard">
+
+                <div class="leaderboard-header">
+                    <span>RANK</span>
+                    <span>DEPARTMENT</span>
+                    <span>POINTS</span>
+                </div>
+
+                <div id="teamList"></div>
+
+            </div>
+
+            <p class="table-note">
+                * Points are displayed according to the currently recorded results.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <img
+            src="iqta-logo.png"
+            alt="IQTA Students Union Logo"
+            class="footer-logo"
+        >
+
+        <h3>IQTA Students Union 2026–27</h3>
+
+        <p>
+            Made by PIXENTRA ADS
+        </p>
+
+        <div class="footer-line"></div>
+
+        <p class="copyright">
+            © 2026–27 IQTA Students Union. All Rights Reserved.
+        </p>
+
+        <p class="footer-credit">
+            Designed for SSM Polytechnic College Tirur
+        </p>
+
+    </footer>
+
+
+    <script src="script.js?v=2"></script>
+
+</body>
+</html>
