@@ -52,36 +52,96 @@ const teams = [
 /* ITEM RESULTS */
 
 const itemResults = [
-    { sport: "Football", status: "Not Published", positions: [] },
-    { sport: "Cricket", status: "Not Published", positions: [] },
-    { sport: "Volleyball", status: "Not Published", positions: [] },
-    {
+     {
         sport: "Badminton(Boys)",
-        status: "Not Published",
+        status: "Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
+            { rank: "3rd", department: "Muhammed Sinan" }
         ]
     },
-    {
-        sport: "Badminton(Girls)",
+     {
+        sport: "Badminton(Boys)",
         status: "Published",
         positions: [
-            { rank: "1st", department: "Computer Engineering" },
-            { rank: "2nd", department: "Civil Engineering" }
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
+            { rank: "3rd", department: "Muhammed Sinan" }
         ]
     },
-    {
-        sport: "Table Tennis",
+     {
+        sport: "Badminton(Boys)",
         status: "Published",
         positions: [
-            { rank: "1st", department: "Mechanical Engineering" },
-            { rank: "2nd", department: "ElectronicsEngineering" }
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
+            { rank: "3rd", department: "Muhammed Sinan" }
         ]
     },
-    { sport: "Athletics", status: "Not Published", positions: [] },
-    { sport: "Basketball", status: "Not Published", positions: [] },
-    { sport: "Ball Badminton", status: "Not Published", positions: [] }
+     {
+        sport: "Badminton(Boys)",
+        status: "Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
+            { rank: "3rd", department: "Muhammed Sinan" }
+        ]
+    },
+   {
+        sport: "Badminton(Boys)",
+        status: "Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
+            { rank: "3rd", department: "Muhammed Sinan" }
+        ]
+    },
+     {
+        sport: "Badminton(Boys)",
+        status: "Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
+            { rank: "3rd", department: "Muhammed Sinan" }
+        ]
+    },
+     {
+        sport: "Badminton(Boys)",
+        status: "Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
+            { rank: "3rd", department: "Muhammed Sinan" }
+        ]
+    },
+   {
+        sport: "Badminton(Boys)",
+        status: "Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
+            { rank: "3rd", department: "Muhammed Sinan" }
+        ]
+    },
+     {
+        sport: "Badminton(Boys)",
+        status: "Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
+            { rank: "3rd", department: "Muhammed Sinan" }
+        ]
+    },
+     {
+        sport: "Badminton(Boys)",
+        status: "Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
+            { rank: "3rd", department: "Muhammed Sinan" }
+        ]
+    }
 ];
 
 
