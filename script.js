@@ -8,8 +8,8 @@
 /* SPORTS DATA */
 
 const sports = [
-    { name: "100m Race", icon: "🏃", status: "" },
-    { name: "100m Race", icon: "🏃", status: "" },
+    { name: "100m Race", icon: "🏃", status: "upcoming" },
+    { name: "100m Race", icon: "🏃", status: "finished" },
     { name: "100m Race", icon: "🏃", status: "" },
     { name: "100m Race", icon: "🏃", status: "" },
     { name: "100m Race", icon: "🏃", status: "" },
