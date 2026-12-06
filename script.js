@@ -8,8 +8,8 @@
 /* SPORTS DATA */
 
 const sports = [
-    { name: "100m Race", icon: "🏃", status: "upcoming" },
-    { name: "100m Race", icon: "🏃", status: "finish" },
+    { name: "100m Race", icon: "🏃", status: "" },
+    { name: "100m Race", icon: "🏃", status: "" },
     { name: "100m Race", icon: "🏃", status: "" },
     { name: "100m Race", icon: "🏃", status: "" },
     { name: "100m Race", icon: "🏃", status: "" },
@@ -163,7 +163,7 @@ function displaySports() {
                 <h3>${sport.name}</h3>
                 <div class="sport-status">
                     <span class="status-dot"
-                        style="${finish ? 'background:#b7ff35' : ''}">
+                        style="${published ? 'background:#b7ff35' : ''}">
                     </span>
                     ${sport.status}
                 </div>
