@@ -25,7 +25,7 @@ const sports = [
 const teams = [
     { name: "Civil Engineering", code: "CS", points: 89 },
     { name: "Mechanical Engineering", code: "MS", points: 98 },
-    { name: "Electrical and Electronics Engineering", code: "EEE", points: 0 },
+    { name: "Electrical and Electronics Engineering", code: "EEE", points: 78 },
     { name: "Electronics Engineering", code: "EL", points: 0 },
     { name: "Automobile Engineering", code: "AS", points: 90 },
     { name: "Computer Engineering", code: "CP", points: 0 },
