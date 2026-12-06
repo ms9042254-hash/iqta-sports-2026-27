@@ -8,30 +8,27 @@
 /* SPORTS DATA */
 
 const sports = [
-    { name: "100m Race", icon: "🏃", status: "" },
-    { name: "100m Race", icon: "🏃", status: "" },
-    { name: "100m Race", icon: "🏃", status: "" },
-    { name: "100m Race", icon: "🏃", status: "" },
-    { name: "100m Race", icon: "🏃", status: "" },
-    { name: "100m Race", icon: "🏃", status: "" },
-    { name: "100m Race", icon: "🏃", status: "" },
-    { name: "100m Race", icon: "🏃", status: "" },
-    { name: "100m Race", icon: "🏃", status: "" },
-    { name: "100m Race", icon: "🏃", status: "" },
-    { name: "100m Race", icon: "🏃", status: "" },
-    { name: "100m Race", icon: "🏃", status: "" },
-    { name: "100m Race", icon: "🏃", status: "" },
-    { name: "100m Race", icon: "🏃", status: "" },
-    { name: "100m Race", icon: "🏃", status: "" },
-    { name: "100m Race", icon: "🏃", status: "" },
-    { name: "100m Race", icon: "🏃", status: "" },
-    { name: "100m Race", icon: "🏃", status: "" },
-    { name: "100m Race", icon: "🏃", status: "" },
-    { name: "100m Race", icon: "🏃", status: "" },
-    { name: "100m Race", icon: "🏃", status: "" },
-    { name: "100m Race", icon: "🏃", status: "" },
-    { name: "100m Race", icon: "🏃", status: "" },
-    { name: "100m Race", icon: "🏃", status: "" }
+    { name: "100m Race", icon: "🏅", status: "" },
+    { name: "100m Race", icon: "🏅", status: "" },
+    { name: "100m Race", icon: "🏅", status: "" },
+    { name: "100m Race", icon: "🏅", status: "" },
+    { name: "100m Race", icon: "🏅", status: "" },
+    { name: "100m Race", icon: "🏅", status: "" },
+    { name: "100m Race", icon: "🏅", status: "" },
+    { name: "100m Race", icon: "🏅", status: "" },
+    { name: "100m Race", icon: "🏅", status: "" },
+    { name: "100m Race", icon: "🏅", status: "" },
+    { name: "100m Race", icon: "🏅", status: "" },
+    { name: "100m Race", icon: "🏅", status: "" },
+    { name: "100m Race", icon: "🏅", status: "" },
+    { name: "100m Race", icon: "🏅", status: "" },
+    { name: "100m Race", icon: "🏅", status: "" },
+    { name: "100m Race", icon: "🏅", status: "" },
+    { name: "100m Race", icon: "🏅", status: "" },
+    { name: "100m Race", icon: "🏅", status: "" },
+    { name: "100m Race", icon: "🏅", status: "" },
+    { name: "100m Race", icon: "🏅", status: "" },
+    { name: "100m Race", icon: "🏅", status: "" }
 ];
 
 
@@ -136,6 +133,24 @@ const itemResults = [
      {
         sport: "Badminton(Boys)",
         status: "Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
+            { rank: "3rd", department: "Muhammed Sinan" }
+        ]
+    },
+     {
+        sport: "Badminton(Boys)",
+        status: "Published",
+        positions: [
+            { rank: "1st", department: "Electrical and Electronics Engineering" },
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
+            { rank: "3rd", department: "Muhammed Sinan" }
+        ]
+    },
+     {
+        sport: "Badminton(Boys)",
+        status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
             { rank: "2nd", department: "Computer Science & Chemical Engineering" },
