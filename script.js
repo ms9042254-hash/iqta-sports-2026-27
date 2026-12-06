@@ -49,7 +49,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -58,7 +58,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -67,7 +67,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -76,7 +76,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -85,7 +85,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -94,7 +94,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -103,7 +103,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -112,7 +112,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -121,7 +121,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -130,7 +130,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -139,7 +139,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -148,7 +148,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -157,7 +157,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -166,7 +166,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -175,7 +175,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -184,7 +184,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -193,7 +193,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -202,7 +202,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -211,7 +211,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -220,7 +220,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -229,7 +229,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -238,7 +238,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -247,7 +247,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -256,7 +256,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -265,7 +265,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -274,7 +274,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -283,7 +283,7 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
     },
@@ -292,10 +292,10 @@ const itemResults = [
         status: "Not Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
-            { rank: "2nd", department: "Computer Science & Chemical Engineering" }
+            { rank: "2nd", department: "Computer Science & Chemical Engineering" },
             { rank: "3rd", department: "Computer Science & Chemical Engineering" }
         ]
-    },
+    }
 ];
 
 
