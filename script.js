@@ -37,7 +37,7 @@ const teams = [
     { name: "Automobile Engineering", code: "AS", points: 0 },
     { name: "Computer Engineering", code: "CP", points: 0 },
     { name: "Computer Science & Chemical Engineering", code: "CS & CH", points: 0 },
-    { name: "Civil Planning & Electrical & Electric Vehicle Technology", code: "CVP & EV", points: 0 }
+    { name: "Civil Planning & Electrical & Electric Vehicle Technology", code: "CVP & EV", points: 100 }
 ];
 
 
