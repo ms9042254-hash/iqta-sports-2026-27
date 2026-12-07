@@ -46,7 +46,7 @@ const teams = [
 const itemResults = [
     {
         sport: "100m Race(Men)",
-        status: "Not Published",
+        status: "Published",
         positions: [
             { rank: "1st", department: "Electrical and Electronics Engineering" },
             { rank: "2nd", department: "Computer Science & Chemical Engineering" },
